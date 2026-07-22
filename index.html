@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pote Spa – Mere end bare pels</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="animations.css" />
+</head>
+<body>
+  <!-- ========== SEKTION 1: HEADER + HERO ========== -->
+  <section class="section-1 hero-entrance" id="forside">
+    <div class="hero-visual" aria-hidden="true">
+      <div class="hero-image-wrap">
+        <img
+          class="hero-image"
+          src="assets/hero-rabbit.png"
+          alt=""
+          width="720"
+          height="860"
+        />
+        <div class="hero-badge">
+          <svg class="badge-van" viewBox="0 0 36 28" fill="none">
+            <path d="M2 16.5h18V5H10L2 10.5v6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M20 9h7l4.5 4.5v3H20V9Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            <circle cx="8.5" cy="21.5" r="2.6" stroke="currentColor" stroke-width="1.6"/>
+            <circle cx="26.5" cy="21.5" r="2.6" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M11.1 21.5h12.3" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M5.9 21.5H2v-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <span class="badge-title">Udekørende</span>
+          <span class="badge-divider"></span>
+          <span class="badge-sub">Vi kommer<br />gerne til dig</span>
+        </div>
+      </div>
+    </div>
+
+    <header class="header">
+      <a href="#forside" class="logo" aria-label="Pote Spa – Forside">
+        <svg class="logo-icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <!-- toes -->
+          <ellipse cx="12.5" cy="15" rx="4.2" ry="5" fill="currentColor"/>
+          <ellipse cx="21" cy="11.5" rx="4.4" ry="5.2" fill="currentColor"/>
+          <ellipse cx="30.5" cy="11.5" rx="4.4" ry="5.2" fill="currentColor"/>
+          <ellipse cx="38.5" cy="16.5" rx="4" ry="4.8" fill="currentColor"/>
+          <!-- main pad with leaf cut -->
+          <path d="M24.5 42c-7.4 0-13.5-5.2-13.5-12.4 0-5.6 3.6-9.6 8.8-11 1.1-.3 2 .5 1.8 1.6-.4 2.4.4 4.6 2.2 5.8 1.7 1.1 3.9 1.1 5.6 0 1.8-1.2 2.6-3.4 2.2-5.8-.2-1.1.7-1.9 1.8-1.6 5.2 1.4 8.8 5.4 8.8 11C42 36.8 35.9 42 28.5 42h-4Z" fill="currentColor"/>
+          <path d="M24.2 22.8c.3-1.5 1.4-2.6 2.8-2.9.9-.2 1.3.9.6 1.5-.7.6-1.2 1.5-1.2 2.5 0 .5-.6.7-1 .4-.6-.5-.9-1.2-1.2-1.5Z" fill="#fbf8f5"/>
+        </svg>
+        <span class="logo-text">
+          <span class="logo-name">POTE SPA</span>
+          <span class="logo-tagline">MERE END BARE PELS</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Hovedmenu">
+        <a href="#forside" class="nav-link">Forside</a>
+        <a href="#behandlinger" class="nav-link">Behandlinger</a>
+        <a href="#om" class="nav-link">Om Pote Spa</a>
+        <a href="#viden" class="nav-link nav-link--dropdown">
+          Viden
+          <svg class="nav-chevron" viewBox="0 0 12 8" fill="none" aria-hidden="true">
+            <path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <a href="#produkter" class="nav-link">Produkter</a>
+        <a href="#anmeldelser" class="nav-link">Anmeldelser</a>
+        <a href="#kontakt" class="nav-link">Kontakt</a>
+      </nav>
+
+      <a href="#book" class="btn btn--primary btn--header">
+        <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <rect x="2.5" y="3.5" width="15" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M2.5 7.5H17.5" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M6.5 2V5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M13.5 2V5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <rect x="5.5" y="10" width="2.5" height="2.5" rx=".4" fill="currentColor"/>
+          <rect x="9" y="10" width="2.5" height="2.5" rx=".4" fill="currentColor"/>
+          <rect x="12.5" y="10" width="2.5" height="2.5" rx=".4" fill="currentColor"/>
+        </svg>
+        Book tid
+      </a>
+    </header>
+
+    <div class="hero">
+      <div class="hero-content">
+        <h1 class="hero-title">
+          <span class="hero-title-line">Kærlighed i</span>
+          <span class="hero-title-line">
+            hver eneste pote
+            <svg class="hero-heart" viewBox="0 0 28 26" fill="none" aria-hidden="true">
+              <path d="M14 23.5S2.5 16.2 2.5 9.2C2.5 5.4 5.4 2.5 9.1 2.5c2.1 0 4 .9 4.9 2.5.9-1.6 2.8-2.5 4.9-2.5 3.7 0 6.6 2.9 6.6 6.7 0 7-11.5 14.3-11.5 14.3Z" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </h1>
+
+        <p class="hero-lead">
+          Professionel pelspleje med kærlighed og ro. Vi skaber trygge rammer og smukke resultater for katte og kaniner.
+        </p>
+
+        <ul class="hero-features">
+          <li class="hero-feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none">
+                <circle cx="20" cy="20" r="17.5" stroke="currentColor" stroke-width="1.4"/>
+                <path d="M20 27.2s-6.5-4-6.5-8c0-2.1 1.6-3.8 3.7-3.8 1.1 0 2.2.5 2.8 1.3.6-.8 1.7-1.3 2.8-1.3 2.1 0 3.7 1.7 3.7 3.8 0 4-6.5 8-6.5 8Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <span class="feature-text">Ro &amp; tryghed<br />i fokus</span>
+          </li>
+          <li class="hero-feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none">
+                <path d="M20 33.5V16.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M20 16.5C14 16.5 9.5 12.5 9 7.5 14.5 8 19 12 20 16.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                <path d="M20 16.5C26 16.5 30.5 12.5 31 7.5 25.5 8 21 12 20 16.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                <path d="M20 22c-4.5.8-7.5 4.5-8 9 3.8-.3 6.8-3.2 8-9Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                <path d="M20 22c4.5.8 7.5 4.5 8 9-3.8-.3-6.8-3.2-8-9Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <span class="feature-text">Naturlige produkter<br />uden skadelige stoffer</span>
+          </li>
+          <li class="hero-feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none">
+                <circle cx="20" cy="18" r="9" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M20 11.5l1.7 3.4 3.7.6-2.7 2.7.6 3.8L20 20.2l-3.3 1.8.6-3.8-2.7-2.7 3.7-.6L20 11.5Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+                <path d="M14 26.5l-2 7 8-3.2 8 3.2-2-7" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <span class="feature-text">Faglighed &amp; erfaring<br />du kan stole på</span>
+          </li>
+          <li class="hero-feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none">
+                <path d="M5 22.5h18.5V12H12.5L5 17.5v5Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+                <path d="M23.5 16H30l4.5 4.5v2H23.5V16Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+                <circle cx="11" cy="27.5" r="2.8" stroke="currentColor" stroke-width="1.4"/>
+                <circle cx="29" cy="27.5" r="2.8" stroke="currentColor" stroke-width="1.4"/>
+                <path d="M13.8 27.5h12.4" stroke="currentColor" stroke-width="1.4"/>
+                <path d="M8.2 27.5H5v-5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="feature-text">Udekørende service<br />vi kommer til dig</span>
+          </li>
+        </ul>
+
+        <div class="hero-actions">
+          <a href="#book" class="btn btn--primary">
+            <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <rect x="2.5" y="3.5" width="15" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M2.5 7.5H17.5" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M6.5 2V5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M13.5 2V5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <rect x="5.5" y="10" width="2.5" height="2.5" rx=".4" fill="currentColor"/>
+              <rect x="9" y="10" width="2.5" height="2.5" rx=".4" fill="currentColor"/>
+              <rect x="12.5" y="10" width="2.5" height="2.5" rx=".4" fill="currentColor"/>
+            </svg>
+            Book tid
+          </a>
+          <a href="#behandlinger" class="btn btn--outline">Se behandlinger</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SEKTION 2: MEST POPULÆRE BEHANDLINGER ========== -->
+  <section class="section-2" id="behandlinger">
+    <div class="section-2-inner">
+      <header class="section-2-header">
+        <h2 class="section-2-title">Mest populære behandlinger</h2>
+        <span class="section-2-divider" aria-hidden="true"></span>
+      </header>
+
+      <div class="treatment-grid">
+        <article class="treatment-card">
+          <div class="treatment-card-image">
+            <img src="assets/treatment-kattespa.png" alt="Fluffy kat hos Kattespa" width="640" height="480" loading="lazy" />
+          </div>
+          <div class="treatment-card-body">
+            <h3 class="treatment-card-title">Kattespa</h3>
+            <p class="treatment-card-text">Skånsom vask og pleje, der reducerer fældning og giver en silkeblød pels.</p>
+            <p class="treatment-card-price">Fra 500 kr.</p>
+          </div>
+        </article>
+
+        <article class="treatment-card">
+          <div class="treatment-card-image">
+            <img src="assets/treatment-kattefrisor.png" alt="Kat efter klip og styling" width="640" height="480" loading="lazy" />
+          </div>
+          <div class="treatment-card-body">
+            <h3 class="treatment-card-title">Kattefrisør</h3>
+            <p class="treatment-card-text">Klip, trim og styling tilpasset din kats behov og race.</p>
+            <p class="treatment-card-price">Fra 550 kr.</p>
+          </div>
+        </article>
+
+        <article class="treatment-card">
+          <div class="treatment-card-image">
+            <img src="assets/treatment-kaninspa.png" alt="Kanin hos Kaninspa" width="640" height="480" loading="lazy" />
+          </div>
+          <div class="treatment-card-body">
+            <h3 class="treatment-card-title">Kaninspa</h3>
+            <p class="treatment-card-text">Tryg og nænsom pleje til kaniner – for sund hud og flot pels.</p>
+            <p class="treatment-card-price">Fra 350 kr.</p>
+          </div>
+        </article>
+
+        <article class="treatment-card">
+          <div class="treatment-card-image">
+            <img src="assets/treatment-kaninpleje.png" alt="Kanin der får pelspleje" width="640" height="480" loading="lazy" />
+          </div>
+          <div class="treatment-card-body">
+            <h3 class="treatment-card-title">Kaninpleje</h3>
+            <p class="treatment-card-text">Børstning, knuder og pelspleje i rolige, trygge rammer.</p>
+            <p class="treatment-card-price">Fra 400 kr.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="section-2-actions">
+        <a href="#priser" class="btn btn--outline btn--section">Se alle behandlinger &amp; priser</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SEKTION 3: OM / VIDEN / FØR-EFTER / PARTNERE / ANMELDELSER ========== -->
+  <section class="section-3" id="om">
+    <div class="section-3-inner">
+      <div class="info-panel">
+        <article class="info-col info-col--about">
+          <div class="info-col-text">
+            <h2 class="info-col-title">Om Pote Spa</h2>
+            <p class="info-col-body">Hos Pote Spa brænder vi for dyrevelfærd, faglighed og individuel omsorg.</p>
+            <a href="#om-pote-spa" class="text-link">Læs mere <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="info-col-media">
+            <img src="assets/about-groomer.png" alt="Pote Spa-frisør der plejer en fluffy kat" width="320" height="400" loading="lazy" />
+          </div>
+        </article>
+
+        <article class="info-col info-col--viden" id="viden">
+          <h2 class="info-col-title">Viden &amp; plejetips</h2>
+          <ul class="viden-list">
+            <li class="viden-item">
+              <img class="viden-avatar" src="assets/avatar-kanin.png" alt="" width="48" height="48" />
+              <div class="viden-copy">
+                <strong>Kanin viden</strong>
+                <span>Lær om kaniners pleje</span>
+              </div>
+            </li>
+            <li class="viden-item">
+              <img class="viden-avatar" src="assets/avatar-kat.png" alt="" width="48" height="48" />
+              <div class="viden-copy">
+                <strong>Katte viden</strong>
+                <span>Tips til sund pels og et trygt katteliv</span>
+              </div>
+            </li>
+          </ul>
+          <a href="#viden-mere" class="text-link">Læs mere <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="info-col info-col--ba">
+          <h2 class="info-col-title">Før &amp; efter</h2>
+          <p class="info-col-body">Se de flotte resultater og bliv inspireret.</p>
+          <div class="ba-slider" data-ba-slider>
+            <img class="ba-after" src="assets/after-cat.png" alt="Kat efter professionel pelspleje" width="480" height="360" loading="lazy" />
+            <div class="ba-before-wrap" style="width: 50%">
+              <img class="ba-before" src="assets/before-cat.png" alt="Kat før pelspleje" width="480" height="360" loading="lazy" />
+            </div>
+            <div class="ba-handle" style="left: 50%" aria-hidden="true">
+              <span class="ba-handle-btn">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M9 7L4 12L9 17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M15 7L20 12L15 17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </div>
+            <input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Træk for at sammenligne før og efter" />
+          </div>
+          <a href="#foer-efter" class="text-link">Se flere <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="info-col info-col--mobile">
+          <h2 class="info-col-title">Udekørende service</h2>
+          <p class="info-col-body">Vi tilbyder professionel pelspleje i vante omgivelser hos dig.</p>
+          <div class="mobile-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 48" fill="none">
+              <path d="M4 28h32V10H18L4 19v9Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+              <path d="M36 16h12l8 8v4H36V16Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+              <circle cx="16" cy="36" r="5" stroke="currentColor" stroke-width="2.2"/>
+              <circle cx="46" cy="36" r="5" stroke="currentColor" stroke-width="2.2"/>
+              <path d="M21 36h20" stroke="currentColor" stroke-width="2.2"/>
+              <path d="M11 36H4V28" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <a href="#udekoerende" class="text-link">Læs mere <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+
+      <div class="section-3-bottom">
+        <article class="panel-card partners-card">
+          <h2 class="panel-card-title">Vores samarbejdspartnere</h2>
+          <div class="partners-grid">
+            <div class="partner">
+              <div class="partner-logo partner-logo--basker">QT Baske<span>r</span></div>
+              <p class="partner-desc">Kvalitetsudstyr til pelspleje</p>
+              <a class="partner-link" href="https://qtbasker.dk" target="_blank" rel="noopener noreferrer">qtbasker.dk</a>
+            </div>
+            <div class="partner">
+              <div class="partner-logo partner-logo--anibio">ANIBIO</div>
+              <p class="partner-desc">Naturlige plejeprodukter til dyr</p>
+              <a class="partner-link" href="https://anibio.dk" target="_blank" rel="noopener noreferrer">anibio.dk</a>
+            </div>
+            <div class="partner">
+              <div class="partner-logo partner-logo--eqdog">
+                <svg class="eqdog-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 14c1.2 1.4 2.6 2 4 2s2.8-.6 4-2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><circle cx="9" cy="10" r="1" fill="currentColor"/><circle cx="15" cy="10" r="1" fill="currentColor"/></svg>
+                EQDÓG
+              </div>
+              <p class="partner-desc">Ergonomisk udstyr til kæledyr</p>
+              <a class="partner-link" href="https://eqdog.dk" target="_blank" rel="noopener noreferrer">eqdog.dk</a>
+            </div>
+            <div class="partner">
+              <div class="partner-logo partner-logo--pawz">PAWZ &amp; CO.</div>
+              <p class="partner-desc">Bæredygtige produkter til kæledyr</p>
+              <a class="partner-link" href="https://pawzogco.dk" target="_blank" rel="noopener noreferrer">pawzogco.dk</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel-card reviews-card" id="anmeldelser">
+          <h2 class="panel-card-title">Anmeldelser</h2>
+          <div class="review-rating">
+            <span class="review-stars" aria-label="5 stjerner">★★★★★</span>
+            <span class="review-score">4,9/5 på Google</span>
+          </div>
+          <blockquote class="review-quote">
+            <span class="review-mark" aria-hidden="true">“</span>
+            <p>Min kat har aldrig været så blød og velduftende. Kan varmt anbefales!</p>
+          </blockquote>
+          <div class="review-author">
+            <img src="assets/avatar-charlie.png" alt="" width="40" height="40" />
+            <span>— Maria &amp; Charlie</span>
+          </div>
+          <a href="#anmeldelser-flere" class="text-link text-link--muted">Se flere anmeldelser <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SEKTION 4: PRODUKTER / INSTAGRAM / BLOG / NYHEDSBREV ========== -->
+  <section class="section-4" id="produkter">
+    <div class="section-4-inner">
+      <div class="promo-row">
+        <article class="promo-card products-card">
+          <div class="products-copy">
+            <h2 class="promo-title">Nøje udvalgte produkter</h2>
+            <ul class="check-list">
+              <li>Parfume- og parabenefri</li>
+              <li>Ingen giftige olier</li>
+              <li>Skånsomme mod hud og pels</li>
+              <li>Udvalgt med omtanke</li>
+            </ul>
+            <a href="#produkter" class="btn btn--outline">Se vores produkter</a>
+          </div>
+          <div class="products-media">
+            <img src="assets/products-tray.png" alt="Naturlige plejeprodukter på træbakke" width="640" height="480" loading="lazy" />
+          </div>
+        </article>
+
+        <article class="promo-card instagram-card">
+          <h2 class="promo-title">Følg os på Instagram @pote.spa</h2>
+          <div class="ig-grid">
+            <img src="assets/ig-1.png" alt="Kanin på Instagram" width="200" height="200" loading="lazy" />
+            <img src="assets/ig-2.png" alt="Kat på Instagram" width="200" height="200" loading="lazy" />
+            <img src="assets/ig-3.png" alt="Kanin på Instagram" width="200" height="200" loading="lazy" />
+            <img src="assets/ig-4.png" alt="Kat på Instagram" width="200" height="200" loading="lazy" />
+            <img src="assets/ig-5.png" alt="Produkter på Instagram" width="200" height="200" loading="lazy" />
+          </div>
+          <a href="https://instagram.com/pote.spa" class="text-link" target="_blank" rel="noopener noreferrer">Se flere på Instagram <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+
+      <div class="blog-block">
+        <h2 class="blog-heading">Seneste blogindlæg</h2>
+        <div class="blog-grid">
+          <article class="blog-card">
+            <div class="blog-card-image">
+              <img src="assets/blog-kanin.png" alt="Brun kanin i haven" width="640" height="480" loading="lazy" />
+            </div>
+            <h3 class="blog-card-title">Sådan passer du din kanin – pelspleje og trivsel</h3>
+            <a href="#blog-kanin" class="text-link">Læs mere <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-card-image">
+              <img src="assets/blog-kat-faeldning.png" alt="Kat i fældningssæson" width="640" height="480" loading="lazy" />
+            </div>
+            <h3 class="blog-card-title">Forårstips: Tips til fældning og pleje af din kat</h3>
+            <a href="#blog-faeldning" class="text-link">Læs mere <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-card-image">
+              <img src="assets/blog-kat-pels.png" alt="Tabbykat med flot pels" width="640" height="480" loading="lazy" />
+            </div>
+            <h3 class="blog-card-title">Kattens pelspleje – derfor er det vigtigere end du tror</h3>
+            <a href="#blog-kattepels" class="text-link">Læs mere <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="newsletter-card">
+            <div class="newsletter-top">
+              <div>
+                <h3 class="newsletter-title">Tilmeld dig vores nyhedsbrev</h3>
+                <p class="newsletter-text">Få tips, gode råd og særlige tilbud direkte i din indbakke.</p>
+              </div>
+              <span class="newsletter-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 40" fill="none">
+                  <rect x="4" y="8" width="40" height="28" rx="4" stroke="currentColor" stroke-width="2"/>
+                  <path d="M6 12l18 12L42 12" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                  <path d="M34 4c0 3-2.5 5-5 5s-5-2-5-5c2.5 0 5-2.5 5-5 0 2.5 2.5 5 5 5Z" fill="#c57f7f"/>
+                </svg>
+              </span>
+            </div>
+            <form class="newsletter-form" action="#" method="post">
+              <label class="sr-only" for="newsletter-email">Din e-mail</label>
+              <input id="newsletter-email" type="email" name="email" placeholder="Din e-mail" required />
+              <button type="submit" class="btn btn--primary btn--full">Tilmeld mig</button>
+            </form>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SEKTION 5: FAQ + KONTAKT ========== -->
+  <section class="section-5" id="kontakt">
+    <div class="section-5-inner">
+      <div class="faq-card">
+        <h2 class="section-5-title">Ofte stillede spørgsmål</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Hvor ofte bør min kat få pelspleje? <span class="faq-chevron" aria-hidden="true"></span></summary>
+            <p>Det afhænger af race og pels, men de fleste katte har godt af professionel pleje hver 6.–10. uge – især langhårsracer.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Hvad bruges der af produkter? <span class="faq-chevron" aria-hidden="true"></span></summary>
+            <p>Vi bruger kun skånsomme, parfume- og parabenefri produkter uden giftige olier – udvalgt med omtanke for hud og pels.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Hvordan foregår en behandling? <span class="faq-chevron" aria-hidden="true"></span></summary>
+            <p>Vi kommer til dig, skaber ro og arbejder i dit kæledyrs tempo. Behandlingen tilpasses altid individuelt.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Tilbyder I killingsrabat? <span class="faq-chevron" aria-hidden="true"></span></summary>
+            <p>Ja – vi tilbyder rabat til killinger og unge kaniner ved den første behandling. Spørg gerne ved booking.</p>
+          </details>
+        </div>
+        <a href="#faq-alle" class="text-link">Se alle spørgsmål <span aria-hidden="true">→</span></a>
+      </div>
+
+      <div class="contact-block">
+        <div class="contact-info">
+          <h2 class="section-5-title">Kontakt os</h2>
+          <ul class="contact-list">
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M6.5 4.5h3l1.5 4-2 1.5a12 12 0 0 0 5.5 5.5l1.5-2 4 1.5v3a2 2 0 0 1-2 2A14.5 14.5 0 0 1 4.5 6.5a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+              </span>
+              <div>
+                <strong>60 69 93 61</strong>
+                <span>Ring eller send sms</span>
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><rect x="3.5" y="5.5" width="17" height="13" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M4.5 7.5 12 13l7.5-5.5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+              </span>
+              <div>
+                <strong>papirnusseri@pote-spa.dk</strong>
+                <span>Vi svarer hurtigst muligt</span>
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="2.4" stroke="currentColor" stroke-width="1.6"/></svg>
+              </span>
+              <div>
+                <strong>Udekørende i udvalgte områder</strong>
+                <span>Se om vi kører i dit område</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form" action="#" method="post">
+          <label class="sr-only" for="contact-name">Dit navn</label>
+          <input id="contact-name" name="name" type="text" placeholder="Dit navn" required />
+          <label class="sr-only" for="contact-email">Din e-mail</label>
+          <input id="contact-email" name="email" type="email" placeholder="Din e-mail" required />
+          <label class="sr-only" for="contact-phone">Telefonnummer</label>
+          <input id="contact-phone" name="phone" type="tel" placeholder="Telefonnummer" />
+          <label class="sr-only" for="contact-message">Besked</label>
+          <textarea id="contact-message" name="message" rows="4" placeholder="Besked" required></textarea>
+          <button type="submit" class="btn btn--primary btn--full">Send besked</button>
+        </form>
+
+        <div class="contact-visual" aria-hidden="true">
+          <img src="assets/contact-cat.png" alt="" width="420" height="560" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#forside" class="logo footer-logo" aria-label="Pote Spa – Forside">
+          <svg class="logo-icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <ellipse cx="12.5" cy="15" rx="4.2" ry="5" fill="currentColor"/>
+            <ellipse cx="21" cy="11.5" rx="4.4" ry="5.2" fill="currentColor"/>
+            <ellipse cx="30.5" cy="11.5" rx="4.4" ry="5.2" fill="currentColor"/>
+            <ellipse cx="38.5" cy="16.5" rx="4" ry="4.8" fill="currentColor"/>
+            <path d="M24.5 42c-7.4 0-13.5-5.2-13.5-12.4 0-5.6 3.6-9.6 8.8-11 1.1-.3 2 .5 1.8 1.6-.4 2.4.4 4.6 2.2 5.8 1.7 1.1 3.9 1.1 5.6 0 1.8-1.2 2.6-3.4 2.2-5.8-.2-1.1.7-1.9 1.8-1.6 5.2 1.4 8.8 5.4 8.8 11C42 36.8 35.9 42 28.5 42h-4Z" fill="currentColor"/>
+            <path d="M24 22.5c1.8-0.2 3.2 1.2 2.6 2.8-.4 1.1-1.4 1.8-2.6 1.8s-2.2-.7-2.6-1.8c-.6-1.6.8-3 2.6-2.8Z" fill="#fbf8f5"/>
+          </svg>
+          <span class="logo-text">
+            <span class="logo-name">POTE SPA</span>
+            <span class="logo-tagline">MERE END BARE PELS</span>
+          </span>
+        </a>
+        <p class="footer-desc">Professionel pelspleje med ro, omsorg og naturlige produkter.</p>
+        <p class="footer-copy">© 2024 Pote Spa – Alle rettigheder forbeholdes</p>
+      </div>
+
+      <nav class="footer-col" aria-label="Hurtige links">
+        <h3 class="footer-heading">Hurtige links</h3>
+        <ul class="footer-links">
+          <li><a href="#behandlinger">Behandlinger</a></li>
+          <li><a href="#om">Om Pote Spa</a></li>
+          <li><a href="#viden">Viden</a></li>
+          <li><a href="#produkter">Produkter</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Info">
+        <h3 class="footer-heading">Info</h3>
+        <ul class="footer-links">
+          <li><a href="#udekoerende">Udekørende service</a></li>
+          <li><a href="#gavekort">Gavekort</a></li>
+          <li><a href="#anmeldelser">Anmeldelser</a></li>
+          <li><a href="#produkter">Blog</a></li>
+          <li><a href="#privatliv">Privatlivspolitik</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-col footer-contact">
+        <h3 class="footer-heading">Kontakt</h3>
+        <ul class="footer-contact-list">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.5 4.5h3l1.5 4-2 1.5a12 12 0 0 0 5.5 5.5l1.5-2 4 1.5v3a2 2 0 0 1-2 2A14.5 14.5 0 0 1 4.5 6.5a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            <a href="tel:+4560699361">60 69 93 61</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M4.5 7.5 12 13l7.5-5.5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            <a href="mailto:papirnusseri@pote-spa.dk">papirnusseri@pote-spa.dk</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="2.4" stroke="currentColor" stroke-width="1.6"/></svg>
+            <span>Udekørende i udvalgte områder</span>
+          </li>
+        </ul>
+        <div class="footer-social">
+          <a href="https://instagram.com/pote.spa" class="social-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/>
+              <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+            </svg>
+          </a>
+          <a href="https://facebook.com" class="social-link" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h3l1-3h-4v-2c0-.6.4-1 1-1Z" fill="currentColor"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-cta">
+        <a href="#book" class="btn btn--primary">
+          <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <rect x="2.5" y="3.5" width="15" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M2.5 7.5H17.5" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M6.5 2V5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M13.5 2V5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <rect x="5.5" y="10" width="2.5" height="2.5" rx=".4" fill="currentColor"/>
+            <rect x="9" y="10" width="2.5" height="2.5" rx=".4" fill="currentColor"/>
+            <rect x="12.5" y="10" width="2.5" height="2.5" rx=".4" fill="currentColor"/>
+          </svg>
+          Book tid
+        </a>
+        <p class="footer-script">
+          Vi glæder os til at forkæle dit kæledyr
+          <svg class="footer-heart" viewBox="0 0 28 26" fill="none" aria-hidden="true">
+            <path d="M14 23.5S2.5 16.2 2.5 9.2C2.5 5.4 5.4 2.5 9.1 2.5c2.1 0 4 .9 4.9 2.5.9-1.6 2.8-2.5 4.9-2.5 3.7 0 6.6 2.9 6.6 6.7 0 7-11.5 14.3-11.5 14.3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+          </svg>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
